@@ -31,9 +31,7 @@ Việc bán phế liệu hiện nay còn nhiều bất cập:
 | Nhóm | Mô tả |
 |------|-------|
 | 🏠 **Người bán** | Hộ gia đình, văn phòng có phế liệu cần bán | 
-| 🚛 **Đơn vị thu mua** | Vựa ve chai, công ty tái chế |
-| 👤 **Admin** | Quản trị viên hệ thống |
-
+| 🚛 **Đơn vị thu mua/admin** | Vựa ve chai, công ty tái chế |
 ---
 
 ## 2. Danh Sách Toàn Bộ Tính Năng
