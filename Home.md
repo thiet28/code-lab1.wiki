@@ -1,56 +1,4 @@
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><h1>🗑️ MVP - Hệ Thống Thu Gom Phế Liệu</h1>
-<blockquote>
-<p><strong>Wiki này mô tả Sản Phẩm Tối Thiểu Dùng Được (MVP)</strong> cho nền tảng kết nối người bán phế liệu với đơn vị thu mua, sử dụng Impact-Effort Matrix để xác định ưu tiên tính năng.</p>
-</blockquote>
-<hr>
-<h2>📋 Mục Lục</h2>
-<ol>
-<li><a href="https://claude.ai/chat/ff84c6f6-0855-4058-abde-2992c75f32ff#1-t%E1%BB%95ng-quan-s%E1%BA%A3n-ph%E1%BA%A9m">Tổng Quan Sản Phẩm</a></li>
-<li><a href="https://claude.ai/chat/ff84c6f6-0855-4058-abde-2992c75f32ff#2-danh-s%C3%A1ch-to%C3%A0n-b%E1%BB%99-t%C3%ADnh-n%C4%83ng">Danh Sách Toàn Bộ Tính Năng</a></li>
-<li><a href="https://claude.ai/chat/ff84c6f6-0855-4058-abde-2992c75f32ff#3-impact-effort-matrix">Impact-Effort Matrix</a></li>
-<li><a href="https://claude.ai/chat/ff84c6f6-0855-4058-abde-2992c75f32ff#4-t%C3%ADnh-n%C4%83ng-c%E1%BB%91t-l%C3%B5i-mvp">Tính Năng Cốt Lõi MVP</a></li>
-<li><a href="https://claude.ai/chat/ff84c6f6-0855-4058-abde-2992c75f32ff#5-l%C3%BD-do-l%E1%BB%B1a-ch%E1%BB%8Dn">Lý Do Lựa Chọn</a></li>
-<li><a href="https://claude.ai/chat/ff84c6f6-0855-4058-abde-2992c75f32ff#6-l%E1%BB%99-tr%C3%ACnh-ph%C3%A1t-tri%E1%BB%83n">Lộ Trình Phát Triển</a></li>
-<li><a href="https://claude.ai/chat/ff84c6f6-0855-4058-abde-2992c75f32ff#7-ti%C3%AAu-ch%C3%AD-th%C3%A0nh-c%C3%B4ng-mvp">Tiêu Chí Thành Công MVP</a></li>
-</ol>
-<hr>
-<h2>1. Tổng Quan Sản Phẩm</h2>
-<h3>Vấn Đề Cần Giải Quyết</h3>
-<p>Việc bán phế liệu hiện nay còn nhiều bất cập:</p>
-<ul>
-<li>Người bán không biết <strong>giá thị trường</strong> tại thời điểm hiện tại</li>
-<li>Khó <strong>đặt lịch</strong> thu mua linh hoạt, phải chờ xe đi qua</li>
-<li>Không có <strong>minh bạch</strong> về loại phế liệu và giá cả</li>
-<li>Thiếu <strong>kết nối trực tiếp</strong> giữa người bán và đơn vị thu mua uy tín</li>
-</ul>
-<h3>Đối Tượng Người Dùng</h3>
-
-Nhóm | Mô tả | Nền tảng
--- | -- | --
-🏠 Người bán | Hộ gia đình, văn phòng có phế liệu cần bán | 📱 App
-🚛 Đơn vị thu mua | Vựa ve chai, công ty tái chế | 📱 App
-👤 Admin | Quản trị viên hệ thống | 📱 App
-
-
-<h3>Định Nghĩa "MVP Thành Công"</h3>
-<blockquote>
-<p>MVP được coi là <strong>thành công</strong> khi <strong>70% người dùng hoàn thành ít nhất 2 đơn đặt lịch</strong> trong 30 ngày đầu sử dụng, chứng minh sản phẩm tạo ra giá trị lặp lại.</p>
-</blockquote>
-<hr>
-<h2>📎 Tài Liệu Liên Quan</h2>
-<ul>
-<li><a href="https://claude.ai/chat/User-Stories">User Stories — Đặt Lịch Thu Gom</a></li>
-<li><a href="https://claude.ai/chat/Wireframes">Wireframes — Luồng Chính</a></li>
-<li><a href="https://claude.ai/chat/API-Spec">API Specification — Bảng Giá Real-time</a></li>
-<li><a href="https://claude.ai/chat/Database-Schema">Database Schema</a></li>
-</ul>
-<hr>
-<p><em>Tài liệu này được cập nhật lần cuối: 2026-03-05 | Phiên bản: 1.2</em><br>
-<em>Người phụ trách: Product Team — Hệ Thống Thu Gom Phế Liệu</em></p></body></html><!--EndFragment-->
-</body>
-</html># 🗑️ MVP - Hệ Thống Thu Gom Phế Liệu
+# 🗑️ MVP - Hệ Thống Thu Gom Phế Liệu
 
 > **Wiki này mô tả Sản Phẩm Tối Thiểu Dùng Được (MVP)** cho nền tảng kết nối người bán phế liệu với đơn vị thu mua, sử dụng Impact-Effort Matrix để xác định ưu tiên tính năng.
 
@@ -58,13 +6,13 @@ Nhóm | Mô tả | Nền tảng
 
 ## 📋 Mục Lục
 
-1. [[Tổng Quan Sản Phẩm](https://claude.ai/chat/ff84c6f6-0855-4058-abde-2992c75f32ff#1-t%E1%BB%95ng-quan-s%E1%BA%A3n-ph%E1%BA%A9m)](#1-tổng-quan-sản-phẩm)
-2. [[Danh Sách Toàn Bộ Tính Năng](https://claude.ai/chat/ff84c6f6-0855-4058-abde-2992c75f32ff#2-danh-s%C3%A1ch-to%C3%A0n-b%E1%BB%99-t%C3%ADnh-n%C4%83ng)](#2-danh-sách-toàn-bộ-tính-năng)
-3. [[Impact-Effort Matrix](https://claude.ai/chat/ff84c6f6-0855-4058-abde-2992c75f32ff#3-impact-effort-matrix)](#3-impact-effort-matrix)
-4. [[Tính Năng Cốt Lõi MVP](https://claude.ai/chat/ff84c6f6-0855-4058-abde-2992c75f32ff#4-t%C3%ADnh-n%C4%83ng-c%E1%BB%91t-l%C3%B5i-mvp)](#4-tính-năng-cốt-lõi-mvp)
-5. [[Lý Do Lựa Chọn](https://claude.ai/chat/ff84c6f6-0855-4058-abde-2992c75f32ff#5-l%C3%BD-do-l%E1%BB%B1a-ch%E1%BB%8Dn)](#5-lý-do-lựa-chọn)
-6. [[Lộ Trình Phát Triển](https://claude.ai/chat/ff84c6f6-0855-4058-abde-2992c75f32ff#6-l%E1%BB%99-tr%C3%ACnh-ph%C3%A1t-tri%E1%BB%83n)](#6-lộ-trình-phát-triển)
-7. [[Tiêu Chí Thành Công MVP](https://claude.ai/chat/ff84c6f6-0855-4058-abde-2992c75f32ff#7-ti%C3%AAu-ch%C3%AD-th%C3%A0nh-c%C3%B4ng-mvp)](#7-tiêu-chí-thành-công-mvp)
+1. [Tổng Quan Sản Phẩm](#1-tổng-quan-sản-phẩm)
+2. [Danh Sách Toàn Bộ Tính Năng](#2-danh-sách-toàn-bộ-tính-năng)
+3. [Impact-Effort Matrix](#3-impact-effort-matrix)
+4. [Tính Năng Cốt Lõi MVP](#4-tính-năng-cốt-lõi-mvp)
+5. [Lý Do Lựa Chọn](#5-lý-do-lựa-chọn)
+6. [Lộ Trình Phát Triển](#6-lộ-trình-phát-triển)
+7. [Tiêu Chí Thành Công MVP](#7-tiêu-chí-thành-công-mvp)
 
 ---
 
@@ -398,10 +346,10 @@ Web dashboard CRUD đơn hàng là tính năng kỹ thuật tương đối đơn
 
 ## 📎 Tài Liệu Liên Quan
 
-- [[User Stories — Đặt Lịch Thu Gom](https://claude.ai/chat/User-Stories)](./User-Stories)
-- [[Wireframes — Luồng Chính](https://claude.ai/chat/Wireframes)](./Wireframes)  
-- [[API Specification — Bảng Giá Real-time](https://claude.ai/chat/API-Spec)](./API-Spec)
-- [[Database Schema](https://claude.ai/chat/Database-Schema)](./Database-Schema)
+- [User Stories — Đặt Lịch Thu Gom](./User-Stories)
+- [Wireframes — Luồng Chính](./Wireframes)  
+- [API Specification — Bảng Giá Real-time](./API-Spec)
+- [Database Schema](./Database-Schema)
 
 ---
 
