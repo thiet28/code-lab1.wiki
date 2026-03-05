@@ -30,9 +30,9 @@ Việc bán phế liệu hiện nay còn nhiều bất cập:
 
 | Nhóm | Mô tả | Nền tảng |
 |------|-------|---------|
-| 🏠 **Người bán** | Hộ gia đình, văn phòng có phế liệu cần bán | 📱 App |
-| 🚛 **Đơn vị thu mua** | Vựa ve chai, công ty tái chế | 📱 App |
-| 👤 **Admin** | Quản trị viên hệ thống | 📱 App |
+| 🏠 **Người bán** | Hộ gia đình, văn phòng có phế liệu cần bán | 
+| 🚛 **Đơn vị thu mua** | Vựa ve chai, công ty tái chế |
+| 👤 **Admin** | Quản trị viên hệ thống |
 
 ---
 
@@ -344,14 +344,5 @@ Web dashboard CRUD đơn hàng là tính năng kỹ thuật tương đối đơn
 
 ---
 
-## 📎 Tài Liệu Liên Quan
 
-- [User Stories — Đặt Lịch Thu Gom](./User-Stories)
-- [Wireframes — Luồng Chính](./Wireframes)  
-- [API Specification — Bảng Giá Real-time](./API-Spec)
-- [Database Schema](./Database-Schema)
-
----
-
-*Tài liệu này được cập nhật lần cuối: 2026-03-05 | Phiên bản: 1.2*  
-*Người phụ trách: Product Team — Hệ Thống Thu Gom Phế Liệu*
+Flappy-Devs — Hệ Thống Thu Gom Phế Liệu*
